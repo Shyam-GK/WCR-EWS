@@ -1,0 +1,19 @@
+company,sector,title,sentiment_label,sentiment_score,source,url,published_date,fetch_date,coverage_flag,unique_key
+Apple,Technology,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,4d10ac4ded973026fa81940b54fc57cd
+Microsoft,Technology,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,5051fcd6255c7ebc29113d4b081dfc2c
+Tesla,EV,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,3b8c6f765d52dcdbc9f1a611394af4dc
+Nvidia,Semiconductors,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,813fd3720edb73ff7069c27df2e9a50a
+Amazon,E-Commerce,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,94a0187dfb25500a3cf8d6ad1aa1581b
+Meta,Technology,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,743b5933d816e275dc5fe2530d7f4faa
+Google,Technology,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,0468dbca7e73260f182fb67d6f8e5f40
+JPMorgan,Banking,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,3c4944628bdaea9b6647f6901b7d942b
+Goldman Sachs,Banking,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,8a74030483fad1b3ca8286b93c7f0091
+Boeing,Aerospace,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,d93f43092524e42febcc1264a4f13a8b
+Intel,Semiconductors,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,a35cb29aca398f43d83c15fd990a5a9b
+Ford,Automobile,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,75b9a0f76922e34a23239e160c337e8e
+Moderna,Pharma,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,185d5c96fbdbf78664be70c5b42eee3a
+Pfizer,Pharma,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,5ac67a28d004dcb4f6373793d867c822
+Rivian,EV,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,3318abad506dcba1fad119f4bbc40628
+Lucid,EV,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,ba960e19e2d6251022d116baa99c89dd
+Carnival,Travel,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,965691217e3987efda883c531d224511
+AMC Entertainment,Media,No recent media coverage,Negative,-0.296,System,,2026-01-11,2026-01-11 23:08,FALLBACK,93dc8d166fb43899111b0c146b88fede

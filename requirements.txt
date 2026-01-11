@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+selenium
+beautifulsoup4
+nltk
+plotly
+webdriver-manager
+feedparser
+gnews
+yfinance
+scikit-learn
+vaderSentiment
+ratelimit
+wordcloud
+streamlit-aggrid
